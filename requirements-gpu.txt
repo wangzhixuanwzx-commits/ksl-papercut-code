@@ -1,0 +1,7 @@
+# generation scripts (CUDA GPU)
+torch
+diffusers        # generate_qwen.py needs a recent release with the Qwen-Image ControlNet pipeline
+transformers
+accelerate
+bitsandbytes     # generate_qwen.py, 4-bit loading
+gguf             # generate_qwen.py, only when QWEN_GGUF is set

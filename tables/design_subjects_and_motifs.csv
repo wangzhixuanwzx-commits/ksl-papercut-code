@@ -1,0 +1,49 @@
+﻿设计,类别,集合,题材描述,形象名称,依据
+figure_05,人物,A、B,a standing man with hands on the belly,man; frontal face,[6]上册第88页，「男人」
+figure_06,人物,A、B,a standing black-faced man holding a pipe,black ghost; man,[6]上册第89页，「男人」一节的「黑鬼」
+figure_15,人物,B,a woman riding a fish,woman; frontal face,[6]上册第84页，「女人」
+figure_17,人物,B,a seated bearded deity,deity; frontal face,[6]上册第79页，「神像」
+figure_21,人物,A、B,a woman seated in a sedan chair,woman; frontal face,[6]上册第82页，「女人」
+figure_22,人物,A、B,a standing woman holding flowers,woman; frontal face,[6]上册第82页，「女人」
+animal_05,动物,B,a rabbit,rabbit,[6]上册第113页，「兔子」
+animal_06,动物,A、B,a rabbit,rabbit,[6]上册第113页，「兔子」
+animal_10,动物,A、B,a bird,bird,[6]上册第111页，「鸟」
+animal_12,动物,A、B,a flying bird,bird,[6]上册第111页，「鸟」
+animal_18,动物,A、B,a cat,cat,[6]上册第111页，「猫」
+animal_22,动物,B,a monkey,monkey,[6]上册第116页，「猴子」
+plant_04,植物,B,a persimmon,persimmon; plant,[6]上册第100页，「柿子」
+plant_08,植物,A、B,a pomegranate,pomegranate; plant,[6]上册第98页，「石榴果」
+plant_13,植物,A、B,a peach,peach; plant,[6]上册第98页，「桃子」
+plant_21,植物,B,a peach blossom,peach blossom; plant,[6]上册第94页，「桃花」
+plant_23,植物,A、B,a tree,tree; plant,[6]上册第100页，「树」
+plant_29,植物,A、B,a tree,tree; plant,[6]上册第101页，「树」
+object_06,日常,A、B,a cup,cup; teacup,[6]上册第125页，「杯子」
+object_11,日常,B,an incense burner,incense burner,[6]上册第119页，「香炉」
+object_14,日常,B,a light bulb with leaves,light bulb,[6]上册第124页，「灯泡」（长叶的灯泡）
+object_15,日常,A、B,a flowerpot,flowerpot,[6]上册第122页，「花盆」
+object_22,日常,A、B,a festive lantern,festive lantern,[6]上册第123页，「花灯」
+object_25,日常,A、B,an incense burner,incense burner,[6]上册第119页，「香炉」
+window_05,窗花,A,a window flower,,作者数据集的类别「窗花」；图见《中国最美剪纸 库淑兰剪纸艺术》
+window_06,窗花,A,a window flower,,作者数据集的类别「窗花」；图见《中国最美剪纸 库淑兰剪纸艺术》
+window_09,窗花,A,a window flower,,作者数据集的类别「窗花」；图见《中国最美剪纸 库淑兰剪纸艺术》
+window_17,窗花,A,a window flower,,作者数据集的类别「窗花」；图见《中国最美剪纸 库淑兰剪纸艺术》
+border_03,边框,A,a border band,,[6]上册第130页，「边框」
+border_07,边框,A,a border band,,[6]上册第130页，「边框」
+border_08,边框,A,a border band,,[6]上册第130页，「边框」
+border_10,边框,A,a border band,,[6]上册第130页，「边框」
+figure_25,人物,不参与评测,a woman standing in a doorway,woman; frontal face,[6]上册第84页，「女人」
+animal_24,动物,不参与评测,a cat,cat,[6]上册第112页，「猫」
+plant_12,植物,不参与评测,a plum blossom,plum blossom; plant,[6]上册第94页，「梅花」
+object_16,日常,不参与评测,a festive lantern,festive lantern,[6]上册第124页，「花灯」
+j_figure_01,人物,第3.6节,a standing black-faced man holding a whisk,black ghost; man; frontal face,
+j_figure_10,人物,第3.6节,a standing woman with an elaborate headdress,woman; frontal face,
+j_figure_19,人物,第3.6节,a woman seated on a chair holding flowers,woman; frontal face,
+j_animal_37,动物,第3.6节,a leaping spotted tiger,tiger,
+j_animal_44,动物,第3.6节,a crouching rabbit,rabbit,
+j_animal_35,动物,第3.6节,a spider,spider,
+j_plant_07,植物,第3.6节,a peach,peach; immortal peach,
+j_plant_25,植物,第3.6节,a pomegranate,pomegranate,
+j_plant_22,植物,第3.6节,a round flower,flower; chrysanthemum,
+j_object_17,日常器物,第3.6节,an incense burner with incense sticks,incense burner,
+j_object_13,日常器物,第3.6节,a round plate with a sun at the centre,plate,
+j_object_07,日常器物,第3.6节,a lamp stand,lamp; light bulb,

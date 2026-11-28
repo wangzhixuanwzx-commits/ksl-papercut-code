@@ -1,0 +1,24 @@
+﻿类别,形象,层次,英文短语,排除理由
+人物,body,符号,straight vertical body outline when standing,取决于姿势
+人物,body,符号,gourd-shaped body outline when seated,取决于姿势
+人物,human figure,符号,human body with tiger or deer head,特指个别作品的变形形象
+人物,human figure,符号,human figure merged with trees and flowers,组合构图
+人物,human figure,符号,human figure merged with sun or moon,组合构图
+人物,woman,符号,woman merged with white peony and lotus,人与植物的组合构图，不是单个人物的特征
+动物,bird,符号,black bird with red beak,特指一首歌谣里的鸟，颜色不通用
+日常,lantern,符号,chrysanthemum-shaped lantern,特指一种灯
+日常,lantern,符号,door-god lantern,灯的种类，不是外观特征
+日常,lantern,符号,revolving horse lantern,灯的种类，不是外观特征
+日常,lantern,符号,rooster-shaped lantern with flapping wings,特指一种灯
+日常,teacup,符号,two pale blue-green and red teacups,含数量
+日常,vase,符号,vase formed from cat pattern,特指个别作品
+日常,vase,符号,vase formed from human-shaped pattern,特指个别作品
+植物,pomegranate,符号,pomegranate tree in flower,描述的是整棵树，不是单个石榴
+植物,pomegranate,符号,pomegranate tree with red flowers,描述的是整棵树，不是单个石榴
+植物,pomegranate,符号,branches full of pomegranates,描述的是整枝，不是单个石榴
+植物,pomegranate,符号,pomegranate tree covered in red,描述的是整棵树，不是单个石榴
+通用,dot,符号,dots scattered through the floral crown,限定了位置（花冠）
+通用,dot,符号,dots and flower shapes woven into wreath,限定了位置（花环）
+通用,dot,符号,dots accenting the clothing,限定了位置（服饰）
+通用,dot,符号,dots scattered over sky and ground,描述整幅画面的空间
+植物,peach blossom,符号,peach blossom red as fire,与“fire-red peach blossom”重复
