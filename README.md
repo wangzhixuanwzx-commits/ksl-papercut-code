@@ -4,7 +4,7 @@ Code and data tables for the paper *Digital preservation and symbol-driven gener
 
 The paper controls generation from the input side, without changing the models:
 
-- **Outline thickening.** The same colour boundaries are drawn as a thin (2 px) and a thick (6 px) outline.
+- **Outline thickening.** The same color boundaries are drawn as a thin (2 px) and a thick (6 px) outline.
 - **Layered prompts.** Prompts are built by fixed rules from symbol entries that each cite their source: subject, style sentence, symbol layer (visible features) and meaning layer (folk meaning), with a mismatched control.
 
 This repository holds the code for these two steps, for generation with off-the-shelf models and their ControlNets, and for the two structural metrics (edge F1 and region closure).
@@ -13,7 +13,7 @@ This repository holds the code for these two steps, for generation with off-the-
 
 | File | What it does |
 |---|---|
-| `ksl/outline.py` | Extracts the thin and thick outlines from a flat-colour image |
+| `ksl/outline.py` | Extracts the thin and thick outlines from a flat-color image |
 | `ksl/prompts.py` | Builds the prompts L0–L3 and LX from a table of sourced entries |
 | `ksl/metrics.py` | Edge precision, recall and F1, and region closure, against the input outline |
 | `run_demo.py` | Runs the three steps above on a toy image. CPU only, no model download |
@@ -45,7 +45,7 @@ All scripts were run for this release. On one design of the paper, with its prom
 
 ## Using your own material
 
-1. Prepare a flat-colour image of one element (clear boundaries, each region filled with one colour).
+1. Prepare a flat-color image of one element (clear boundaries, each region filled with one color).
 2. Write an entry table in the format of `examples/example_entries.csv`. The columns are explained at the top of `ksl/prompts.py`. Give every entry its source.
 3. Call `ksl.outline.extract` and `ksl.prompts.build` as in `run_demo.py`.
 
@@ -69,9 +69,9 @@ The tables that the paper refers to are in `tables/`. They are CSV files in UTF-
 
 Apart from these tables, no data from the study is included. The toy image and the entries in `examples/` were made for this repository; they are placeholders and are not part of the dataset or the lexicon of the paper.
 
-The original images come from published catalogues and cannot be redistributed. The recoloured elements, outlines, pattern-symbol images, the full lexicon of symbol entries, the texts of the songs and the generated images derive from Ku Shulan's works and are not public. They are available from the corresponding author of the paper on reasonable request, for non-commercial research.
+The original images come from published catalogs and cannot be redistributed. The recolored elements, outlines, pattern-symbol images, the full lexicon of symbol entries, the texts of the songs and the generated images derive from Ku Shulan's works and are not public. They are available from the corresponding author of the paper on reasonable request, for non-commercial research.
 
-## Licence
+## License
 
 Code: MIT License (`LICENSE`). Tables in `tables/`: CC BY-NC 4.0; keep the source information of the entries when reusing them.
 
