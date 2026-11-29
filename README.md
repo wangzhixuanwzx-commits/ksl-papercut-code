@@ -41,7 +41,7 @@ python score.py outputs/toy_flower_thick_sdxl_seed0.png outputs/toy_flower_thin.
 
 For Qwen-Image, encode the prompt first and then generate (see the top of `generate_qwen.py`).
 
-`run_demo.py` and `score.py` were run for this release. The two generation scripts use the models and settings of the paper and take one outline and one prompt at a time; in this single-image form they have not been rerun on a GPU.
+All scripts were run for this release. On one design of the paper, with its prompt and seed, `generate.py` (SDXL and SD 1.5) and `generate_qwen.py` (with `QWEN_GGUF` set to the Q4_K_M file) reproduced the images of the paper pixel for pixel (one NVIDIA H100 20 GB slice; diffusers 0.32.2 for SDXL and SD 1.5, diffusers 0.41.0 for Qwen-Image).
 
 ## Using your own material
 
